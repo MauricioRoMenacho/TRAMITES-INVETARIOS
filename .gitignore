@@ -1,0 +1,27 @@
+# =====================
+# Django / Python
+# =====================
+__pycache__/
+*.py[cod]
+*.sqlite3
+.env
+venv/
+.env.*
+*.log
+media/
+staticfiles/
+
+# =====================
+# Angular / Node
+# =====================
+node_modules/
+dist/
+.angular/
+npm-debug.log*
+yarn-error.log*
+
+# =====================
+# Sistema
+# =====================
+.DS_Store
+Thumbs.db
